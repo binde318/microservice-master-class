@@ -1,0 +1,17 @@
+@baseUrl = http://localhost:8083
+@userId = 1
+
+### Add item to cart
+POST {{baseUrl}}/api/cart
+Content-Type: application/json
+X-User-ID: {{userId}}
+
+{
+  "productId": 101,
+  "quantity": 2
+}
+
+### Create order from cart
+POST {{baseUrl}}/api/orders
+Content-Type: application/json
+X-User-ID: {{userId}}

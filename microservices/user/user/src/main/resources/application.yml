@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: user-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/userdb
+    password: mass
+    username: postgres
+  jpa:
+    show-sql: true
+    database: POSTGRESQL
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgresSQLDialect
+#  h2:
+#    console:
+#      enabled: true
+#
+#  datasource:
+#    url: jdbc:h2:mem:test
+#
+#  jpa:
+#    show-sql: true
+#    hibernate:
+#      ddl-auto: create
+
+server:
+  port: 8082
+
+#endpoint:
+#  health:
+#    show-details: always
+#
+#management:
+#  endpoints:
+#    web:
+#      exposure:
+#        include: '*'
+
